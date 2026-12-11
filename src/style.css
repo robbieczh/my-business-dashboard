@@ -11,7 +11,7 @@
   --brand-soft: #F3E1E8;   /* rose tint: selected menu item, the main figure's card */
   --brand-ink: #5A1A2B;    /* text on the rose tint (10:1) */
   --gold: #B8963E;         /* 古铜金: decoration only (the logo stripe) */
-  --page: #EFEDE9;         /* canvas behind the cards */
+  --page: #E3EEF9;         /* canvas behind the cards: light blue (muted text 5.1:1 on it) */
   --surface: #FFFFFF;      /* cards */
   --surface-2: #F5F3EF;    /* soft fill: hover, tracks, code, side panel items */
   --border: #E6E1DA;       /* hairlines */
